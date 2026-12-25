@@ -1,0 +1,15 @@
+﻿using ClinicSystem.Entities.Enums;
+
+namespace ClinicSystem.Dtos.Doctor
+{
+    public class CreateDoctorDto
+    {
+        public string FullName { get; set; }
+        public DoctorTitle Title { get; set; }
+        public int YearsOfExperience { get; set; }
+        public string Phone { get; set; }
+        public string? Email { get; set; }
+
+        public int ClinicId { get; set; }
+    }
+}
